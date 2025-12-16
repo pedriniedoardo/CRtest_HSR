@@ -1,0 +1,26 @@
+{
+    "id": "1445404F",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/04_test_cellwise_extraction_bamFiltered.R",
+    "project_path": "scr/04_test_cellwise_extraction_bamFiltered.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1733404287554.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "173,86",
+        "scrollLine": "152"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1733326815,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1733326815,
+    "read_only": false,
+    "read_only_alternatives": []
+}

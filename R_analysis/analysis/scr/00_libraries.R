@@ -1,0 +1,5 @@
+renv::install("bioc::rtracklayer")
+renv::install("GGally")
+renv::install("bioc::miloR")
+renv::install("bioc::scater")
+renv::install("bioc::scran")

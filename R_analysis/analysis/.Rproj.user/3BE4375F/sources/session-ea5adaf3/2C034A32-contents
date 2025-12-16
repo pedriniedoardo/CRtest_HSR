@@ -1,0 +1,18 @@
+library(ggside)
+
+ggplot(iris, aes(Sepal.Width, Sepal.Length)) +
+  geom_point() + 
+  geom_xsidehistogram(aes(fill = Species)) +
+  as_ggside_layer(
+    geom_vline(xintercept = 3), 
+    side = "x"
+  )
+
+ggplot(mpg, aes(displ, hwy, colour = class)) + 
+  geom_point(size = 2) +
+  geom_xsideboxplot(orientation = "y") +
+  geom_ysideboxplot(orientation = "x")
+  # geom_ysideboxplot(aes(y =class), orientation = "y") +
+  # geom_ysidedensity(aes(x = after_stat(density)), position = "stack") +
+  # scale_ysidex_continuous(guide = guide_axis(angle = 90), minor_breaks = NULL) +
+  theme(ggside.panel.scale = .3)

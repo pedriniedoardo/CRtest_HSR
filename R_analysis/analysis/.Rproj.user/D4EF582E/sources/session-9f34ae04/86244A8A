@@ -1,0 +1,26 @@
+{
+    "id": "86244A8A",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/00_miloR_test_sofia.R",
+    "project_path": "scr/00_miloR_test_sofia.R",
+    "type": "r_source",
+    "hash": "151201985",
+    "contents": "",
+    "dirty": false,
+    "created": 1730927433617.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "16,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1730931353,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1730931353262,
+    "read_only": false,
+    "read_only_alternatives": []
+}

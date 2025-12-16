@@ -1,0 +1,7 @@
+LUT_gene_fix <- rtracklayer::import(gtf_file_loc) %>%
+  as.data.frame() %>%
+  dplyr::filter(type == "gene") %>%
+  dplyr::select(gene_id,gene_name) %>%
+  # make the gene names unique. this is needed for the sparse matrix generation
+  mutate(gene_name2 = make.unique(gene_name)) %>%
+  mutate(gene_id2 = paste0("GX:Z:",gene_id))

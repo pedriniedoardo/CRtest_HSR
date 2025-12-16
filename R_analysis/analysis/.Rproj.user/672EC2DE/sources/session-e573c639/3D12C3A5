@@ -1,0 +1,26 @@
+{
+    "id": "3D12C3A5",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/01_summary_feature.R",
+    "project_path": "scr/01_summary_feature.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1733407570902.0,
+    "source_on_save": false,
+    "relative_order": 7,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "248,16",
+        "scrollLine": "240"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1733410404,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1733410404703,
+    "read_only": false,
+    "read_only_alternatives": []
+}

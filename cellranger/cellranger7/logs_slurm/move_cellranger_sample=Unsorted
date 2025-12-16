@@ -1,0 +1,39 @@
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 2
+Rules claiming more threads will be scaled down.
+Provided resources: mem_mb=250, mem_mib=239, disk_mb=1000, disk_mib=954, cpus=1
+Select jobs to execute...
+
+[Thu Oct 10 11:43:43 2024]
+rule move_cellranger:
+    input: /beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/cellranger/cellranger7/Unsorted
+    output: /beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/cellranger/cellranger7/output/Unsorted, /beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/cellranger/cellranger7/output/web_summaries/Unsorted_web_summary.html
+    log: logs/Unsorted/02_MoveCellranger.log
+    jobid: 0
+    benchmark: benchmarks/Unsorted/02_MoveCellranger.txt
+    reason: Forced execution
+    wildcards: sample=Unsorted
+    resources: mem_mb=250, mem_mib=239, disk_mb=1000, disk_mib=954, tmpdir=/tmp, cpus=1
+
+
+        # copy
+        echo "copy summary <Unsorted>" >> logs/Unsorted/02_MoveCellranger.log
+
+        # copy the web summary from the output in an individula folder
+        cp /beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/cellranger/cellranger7/Unsorted/outs/web_summary.html /beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/cellranger/cellranger7/output/web_summaries/Unsorted_web_summary.html >> logs/Unsorted/02_MoveCellranger.log
+
+        echo "summary copied <Unsorted>" >> logs/Unsorted/02_MoveCellranger.log
+
+        # move
+        echo "start move files <Unsorted>" >> logs/Unsorted/02_MoveCellranger.log
+        
+        # move the files to the destination folder
+        mv /beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/cellranger/cellranger7/Unsorted /beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/cellranger/cellranger7/output/Unsorted >> logs/Unsorted/02_MoveCellranger.log
+
+        echo "move completed <Unsorted>" >> logs/Unsorted/02_MoveCellranger.log
+        
+Activating conda environment: env_cellranger7.1
+[Thu Oct 10 11:43:44 2024]
+Finished job 0.
+1 of 1 steps (100%) done

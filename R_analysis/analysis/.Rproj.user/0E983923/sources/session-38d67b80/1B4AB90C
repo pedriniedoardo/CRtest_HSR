@@ -1,0 +1,27 @@
+{
+    "id": "1B4AB90C",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/100_pipeline_IntroExon_testSingleSample.R",
+    "project_path": "scr/100_pipeline_IntroExon_testSingleSample.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1737119796443.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "163,43",
+        "scrollLine": "144"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1737125379,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1737125379909,
+    "read_only": false,
+    "read_only_alternatives": []
+}

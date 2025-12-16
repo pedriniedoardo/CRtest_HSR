@@ -1,0 +1,27 @@
+{
+    "id": "ECE64CA7",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/00_test_length_introns_genes.R",
+    "project_path": "scr/00_test_length_introns_genes.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1731510339831.0,
+    "source_on_save": false,
+    "relative_order": 11,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "76,19",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1731513552,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1731513552660,
+    "read_only": false,
+    "read_only_alternatives": []
+}

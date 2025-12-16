@@ -1,0 +1,24 @@
+{
+    "id": "0E42D79D",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/06_compare_object.R",
+    "project_path": "scr/06_compare_object.R",
+    "type": "r_source",
+    "hash": "1306888931",
+    "contents": "",
+    "dirty": false,
+    "created": 1733830789637.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1733328225,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1733328225,
+    "read_only": false,
+    "read_only_alternatives": []
+}

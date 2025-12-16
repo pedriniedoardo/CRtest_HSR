@@ -1,0 +1,27 @@
+{
+    "id": "30AF1915",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/00_explore_cell_barcodes_S1.R",
+    "project_path": "scr/00_explore_cell_barcodes_S1.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1729699705352.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "73,7",
+        "scrollLine": "57"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1729699961,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1729699961853,
+    "read_only": false,
+    "read_only_alternatives": []
+}

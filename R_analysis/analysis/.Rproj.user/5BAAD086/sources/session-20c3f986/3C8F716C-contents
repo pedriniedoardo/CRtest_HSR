@@ -1,0 +1,1 @@
+sum(!data.frame(barcodes_common) == read_tsv(paste0(folder,"cell_barcodes_common.txt"),col_names = F))

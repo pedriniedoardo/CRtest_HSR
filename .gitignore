@@ -1,0 +1,17 @@
+# files
+*.log
+*.mro
+
+# folders
+.snakemake/
+benchmarks/
+logs/
+results/
+pypette/
+logs/
+results_old/
+output/
+data/
+raw_data/
+sharespace/
+out/

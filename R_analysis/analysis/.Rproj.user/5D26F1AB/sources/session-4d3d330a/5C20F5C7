@@ -1,0 +1,26 @@
+{
+    "id": "5C20F5C7",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/05_sample_preprocessing_plot.R",
+    "project_path": "scr/05_sample_preprocessing_plot.R",
+    "type": "r_source",
+    "hash": "1156163026",
+    "contents": "",
+    "dirty": false,
+    "created": 1746462411537.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "129,0",
+        "scrollLine": "97"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1746467304,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1746467304967,
+    "read_only": false,
+    "read_only_alternatives": []
+}

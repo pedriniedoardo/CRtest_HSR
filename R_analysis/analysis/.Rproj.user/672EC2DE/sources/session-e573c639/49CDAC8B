@@ -1,0 +1,26 @@
+{
+    "id": "49CDAC8B",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/01_summary_feature_seurat.R",
+    "project_path": "scr/01_summary_feature_seurat.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1733401211955.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "41,94",
+        "scrollLine": "31"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1731069263,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1731069263,
+    "read_only": false,
+    "read_only_alternatives": []
+}

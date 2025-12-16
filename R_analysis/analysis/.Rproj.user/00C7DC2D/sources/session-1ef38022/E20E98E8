@@ -1,0 +1,26 @@
+{
+    "id": "E20E98E8",
+    "path": "/beegfs/scratch/ric.cosr/ric.cosr/CRtest_genova_pedrini/R_analysis/analysis/scr/00_test_label_transfer_transfer.R",
+    "project_path": "scr/00_test_label_transfer_transfer.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1734536247009.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "310,21",
+        "scrollLine": "296"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1734541089,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1734541089317,
+    "read_only": false,
+    "read_only_alternatives": []
+}

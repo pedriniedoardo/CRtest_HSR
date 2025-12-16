@@ -1,0 +1,11 @@
+# libraries ---------------------------------------------------------------
+library(miloR)
+
+# 02 Load data ------------------------------------------------------------
+# load the graph object
+graph_obj <- readRDS("../../sharespace/graph_obj.rds")
+graph_obj.size <- object.size(graph_obj)
+print(graph_obj.size,units = "Mb")
+
+# build the adiacency matrix
+test <- buildFromAdjacency(graph_obj, k=100,is.binary = F)
